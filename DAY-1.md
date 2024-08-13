@@ -127,3 +127,24 @@ docker push <image name>
 ![Screenshot 2024-08-13 112225](https://github.com/user-attachments/assets/ae1b95d0-0f1e-47fe-99cc-3fa6aa4046fb)
 ![Screenshot 2024-08-13 112158](https://github.com/user-attachments/assets/75eba0c7-d949-4b03-aa15-f31a5a8aa085)
 ![Screenshot 2024-08-13 112214](https://github.com/user-attachments/assets/6c90b44a-70a2-4bd2-a65d-4629eb3048f6)
+---
+```
+docker compose version
+```
+![Screenshot 2024-08-13 142927](https://github.com/user-attachments/assets/aedc367b-256c-4d2f-8007-220a75c1b1a7)
+---
+```
+common commands
+```
+![Screenshot 2024-08-13 144527](https://github.com/user-attachments/assets/97ca65cb-7528-4801-aa69-40dc29c4902f)
+---
+```
+Management commands
+```
+![Screenshot 2024-08-13 144619](https://github.com/user-attachments/assets/63a728c9-536c-4de8-89d7-7d62ee6d0b23)
+---
+```
+commands
+```
+![Screenshot 2024-08-13 144713](https://github.com/user-attachments/assets/353f64ec-7d6a-4b09-bdac-bc0aecda57f8)
+---
