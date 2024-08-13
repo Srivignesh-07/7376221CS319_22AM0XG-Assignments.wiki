@@ -148,3 +148,9 @@ commands
 ```
 ![Screenshot 2024-08-13 144713](https://github.com/user-attachments/assets/353f64ec-7d6a-4b09-bdac-bc0aecda57f8)
 ---
+```
+docker compose up
+```
+![Screenshot 2024-08-13 151323](https://github.com/user-attachments/assets/11ecf1fd-f006-4ee5-8e12-d306549ce944)
+---
+```
