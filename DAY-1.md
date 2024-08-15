@@ -1,6 +1,6 @@
 # Basic Docker commands
 
-# Display system-wide information
+## Display system-wide information
 ```
 docker info
 ```
