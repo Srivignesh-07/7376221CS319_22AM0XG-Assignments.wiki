@@ -1,4 +1,4 @@
-# Basic Docker commands
+## # Basic Docker commands
 
 ## Display system-wide information
 ```
@@ -6,6 +6,7 @@ docker info
 ```
 ![Screenshot 2024-08-13 094915](https://github.com/user-attachments/assets/22a0f0bb-eb82-4856-a91c-a31961d261c4)
 ---
+## Docker version
 ```
 docker version
 ```
