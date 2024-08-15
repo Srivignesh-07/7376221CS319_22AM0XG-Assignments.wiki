@@ -36,47 +36,55 @@ docker pull <image-name>
 ```
 ![Screenshot 2024-08-13 100326](https://github.com/user-attachments/assets/00582cf4-a516-43af-9774-ef5f5db31c11)
 ---
-
+## Docker images
 ```
 docker images
 ```
 ![Screenshot 2024-08-13 100659](https://github.com/user-attachments/assets/c57280c2-6791-4bfa-9e1b-5e9be00436a9)
 ---
+## Docker run 
 ```
 docker run -itd <image-name>
 ```
 ![Screenshot 2024-08-13 101138](https://github.com/user-attachments/assets/fccd201f-f45f-400d-9166-52dbe3ca26b3)
 ---
+##Docker ps
 ```
 docker ps
 ```
 ![Screenshot 2024-08-13 101319](https://github.com/user-attachments/assets/ae4898a9-d4bd-4858-af47-3af32dc75a6f)
 ---
+## Docker stop
 ```
 docker stop <Container-ID>
 ```
 ![Screenshot 2024-08-13 101512](https://github.com/user-attachments/assets/5e2ef1bf-98bd-4c47-8d3c-07b3491cb978)
 ---
+## Docker restart
 ```
 docker restart <Container-ID>
 ```
 ![Screenshot 2024-08-13 101702](https://github.com/user-attachments/assets/64238ac2-739a-4472-b8d4-72a32805d718)
 ---
+## Docker logs
 ```
 docker logs <Container-ID>
 ```
 ![Screenshot 2024-08-13 101926](https://github.com/user-attachments/assets/d4f3ee10-0a8c-40a0-ace6-eabd58525369)
 ---
+Docker start
 ```
 docker start <Container-ID>
 ```
 ![Screenshot 2024-08-13 102018](https://github.com/user-attachments/assets/b8527403-50f0-4dfb-b5d5-eac6a4c32217)
 ---
+## Docker rm
 ```
 docker rm <container-id>
 ```
 ![Screenshot 2024-08-13 102601](https://github.com/user-attachments/assets/a1d90b33-f4dc-4beb-92d6-d0469d1d588a)
 ---
+## Docker run-itd
 ```
 docker run -itd -p 7000:80 nginx
 ```
@@ -84,41 +92,49 @@ docker run -itd -p 7000:80 nginx
 
 ![Screenshot 2024-08-13 102907](https://github.com/user-attachments/assets/b5c26475-638b-4ec7-ab32-2b3a23210759)
 ---
+## Docker inspect
 ```
 docker inspect <image name>
 ```
 ![Screenshot 2024-08-13 103431](https://github.com/user-attachments/assets/4074707b-0461-466e-83e0-e0636c41bba4)
 ---
+## Docker save
 ```
 docker save -o <tar file name> <image name>
 ```
 ![Screenshot 2024-08-13 103750](https://github.com/user-attachments/assets/0c2f485d-c05c-4af4-974f-d4ee226184da)
 ---
+## Docker load
 ```
 docker load -i <Tar file name>
 ```
 ![Screenshot 2024-08-13 103911](https://github.com/user-attachments/assets/b4de832d-544f-4897-950a-d5c52e1a02ef)
 ---
+## Docker execute
 ```
 docker exec -it <Container-ID> /bin/bash
 ```
 ![Screenshot 2024-08-13 104335](https://github.com/user-attachments/assets/c7c45c84-e1ed-4240-a1c7-d937a4415650)
 ---
+## Docker rename
 ```
 docker rename <old_name> <new_name>
 ```
 ![Screenshot 2024-08-13 104615](https://github.com/user-attachments/assets/eca504cf-b77e-4584-98da-e1a694de9160)
 ---
+## Docker history
 ```
 docker history <image name>
 ```
 ![Screenshot 2024-08-13 104721](https://github.com/user-attachments/assets/e67a97f6-c921-4213-8cbb-c3470620ca54)
 ---
+## Docker system prune
 ```
 docker system prune
 ```
 ![Screenshot 2024-08-13 104812](https://github.com/user-attachments/assets/df94d704-6f10-4176-8013-7f4e181a96f3)
 ---
+## Docker logout
 ```
 docker logout
 ```
